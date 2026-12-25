@@ -27,5 +27,5 @@ Kept verbatim in substance from upstream: ground rules, timing in frames (§4), 
 
 ## Status
 
-Local repo, first commit 2026-12-25. Not pushed anywhere — publishing is Jay's call.
+First commit 2026-12-25; published the same night on Jay's order to [github.com/jmanhype/jevmax-anime-studio](https://github.com/jmanhype/jevmax-anime-studio) (public, `main`).
 The skill file is not yet installed over the copies at `~/workspace/custom-skills/anime-studio/` or `~/.claude/skills/anime-studio/` — swapping the live skill for the fork is a separate, explicit step.
