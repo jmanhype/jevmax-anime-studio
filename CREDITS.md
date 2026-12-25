@@ -62,7 +62,13 @@ Made for this repo on 2026-12-25, AI-generated on Jay's order and inspected fram
   domain dedication, https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg). The
   counter tick and the resolve tone were synthesized in project (ffmpeg).
   Export verified on the decoded file: −14.4 LUFS integrated, −1.7 dBTP true peak, no black
-  segment of 0.5 s or longer. (One correction to v2's entry, which this replaces: its claim
+  segment of 0.5 s or longer.
+  The 30-second social cut (`assets/film-social-30s.mp4`, 2026-12-25) is cut from this
+  master — cold open, demonstration, count — with its own mix (`film/mix30.py`): the score
+  re-arranged on the cut's boundaries, six of the nine narration lines re-timed, 34 foley
+  contacts mapped through the segment map and re-verified. 30.000 s, 1920×1080, 60 fps,
+  −14.5 LUFS, −1.6 dBTP. It ends on the banner and the tagline; the closing 3,600 landing
+  belongs to the full film. (One correction to v2's entry, which this replaces: its claim
   that "the film ends where the record ends" was wrong — v2's last landmark played the source
   to 420.15 s of a 434.02 s track under a fade.)
 
