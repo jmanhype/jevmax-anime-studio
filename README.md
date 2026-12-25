@@ -75,7 +75,8 @@ departments will be missing — the skill is written for his stack, and says so.
   the one nit (a still-white apron on the colour card, mid-colouring as depicted) is recorded in `CREDITS.md`.
   Setting the social preview on GitHub itself is a repo-settings click only the owner can make.
 - Cinetic added as a department the same night, under the owner's gate: Anthropic models only
-  (Opus 5.6 / Fable 5.2), max effort.
+  (Opus 5.6 / Fable 5.2), max effort. Its first job is the film above: `assets/film.mp4`, built from
+  code by `assets/build_film.py`, loop seam measured at 0.00.
 - The two Grok bots briefed on the upstream skill (2026-12-25) have not yet been re-briefed on the fork.
 
 ## Licence

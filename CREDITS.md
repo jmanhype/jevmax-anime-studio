@@ -40,6 +40,12 @@ Made for this repo on 2026-12-25, AI-generated on Jay's order and inspected fram
 - `assets/cards/` — six department cards (bible, staging, colour, motion, sound, qc) sliced from one grid.
   Known nit, recorded honestly: on the colour card her apron is still white — the drawing is mid-colouring,
   which is what the card depicts.
+- `assets/film.webp` / `assets/film.mp4` — the animated film piece: Cinetic's first job in this studio
+  (2026-12-25), directed by an Anthropic model at max effort per Jay's gate, built entirely from code
+  (`assets/build_film.py`, every frame a pure function of t). 8.0 s, 1280×720, 24 fps, seamless loop
+  (measured seam 0.00; longest freeze 0.62 s, the title hold). The six strip frames play in order, the
+  title lands word by word, the picture settles back to its opening. Silent. The still strip it plays
+  from is `assets/film-strip.webp`.
 
 ## Clips and stills
 
