@@ -85,8 +85,12 @@ departments will be missing — the skill is written for his stack, and says so.
 - Cinetic added as a department the same night, under the owner's gate: Anthropic models only
   (Opus 5.6 / Fable 5.2), max effort. Its first job shipped twice: v1 (a quick silent compositor
   piece, `assets/build_film.py`) was rejected by the owner on sight — "nowhere near" Cinetic's own
-  launch film, and silent. v2 is the film above: the full Cinetic workflow, with sound, reviewed
-  against Cinetic's 60-second showcase before it shipped. Details in `CREDITS.md` and `film/`.
+  launch film, and silent. v2 (24 s, full Cinetic workflow, with sound) shipped the same night;
+  the owner then ordered the real thing at the demo's own length and standard — v3, the film
+  above: 60 seconds, scripted and edit-mapped first, built with Cinetic's kinetic-type stack
+  after a frame-by-frame dissection of Cinetic's own launch film. v4 followed on the owner's
+  polish verdict: a physical hanging sign, ink-stamp QC, grain over the whole picture, Kokoro
+  narration, layered sound. Details in `CREDITS.md` and `film/`.
 - The two Grok bots briefed on the upstream skill (2026-12-25) have not yet been re-briefed on the fork.
 
 ## Licence

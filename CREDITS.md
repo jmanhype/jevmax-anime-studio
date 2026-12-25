@@ -61,8 +61,17 @@ Made for this repo on 2026-12-25, AI-generated on Jay's order and inspected fram
   sketch, industrial relay, slide projector. "Holga shuttersound" by Doitashimashite (public
   domain dedication, https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg). The
   counter tick and the resolve tone were synthesized in project (ffmpeg).
-  Export verified on the decoded file: −14.4 LUFS integrated, −1.7 dBTP true peak, no black
-  segment of 0.5 s or longer.
+  v4 (2026-12-25, same day, on the owner's verdict that v3 read "basic"): the sign is now a
+  physical object — lit paper, printed border, letterpress type, chains and a hook, an edge
+  seen mid-flip, a decaying swing; the QC stamp strikes as ink (double strike, ring, rotated);
+  a grain and vignette pass runs over the whole picture. Narration re-recorded with Kokoro-82M
+  (af_heart — the engine Cinetic's own demo used; the owner's Caramel-2 mix remains one
+  command away in `film/mix60.py` history). Sound layered: the landing carries a synthesized
+  low thump, the flip a whoosh under the latch, the stamp a wet relay plus a paper slap —
+  96 contacts, all verified. Export verified: 60.000 s, 1920×1080, 60 fps, −14.5 LUFS,
+  −1.6 dBTP. The mix master (183 MB — grain is expensive) stays local; the shipped asset is a
+  crf-19 delivery encode of it, audio copied bit-exact: SHA-256
+  2652049ad560d3ef34a6faa35c0dea3a3369fe28a8d90166152dc0ae5b82c61e.
   The 30-second social cut (`assets/film-social-30s.mp4`, 2026-12-25) is cut from this
   master — cold open, demonstration, count — with its own mix (`film/mix30.py`): the score
   re-arranged on the cut's boundaries, six of the nine narration lines re-timed, 34 foley

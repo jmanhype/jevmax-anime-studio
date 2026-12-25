@@ -43,6 +43,50 @@ def rr(x, y, w, h, r):
     out.setRectXY(sk.Rect.MakeXYWH(x, y, w, h), r, r)
     return out
 
+GRAIN = [sk.Image.open(f"work/grain-{i}.png") for i in range(4)]
+
+
+def soft_shadow(cv, x, y, w, h, r=10, dx=10, dy=16, blur=14, alpha=95):
+    pt = sk.Paint(AntiAlias=True, Color=0xFF000000, Alphaf=alpha / 255.0)
+    pt.setMaskFilter(sk.MaskFilter.MakeBlur(sk.BlurStyle.kNormal_BlurStyle, blur))
+    cv.drawRRect(rr(x + dx, y + dy, w, h, r), pt)
+
+
+def paper_paint(x0, y0, x1, y1, alpha=255):
+    grad = sk.GradientShader.MakeLinear(
+        [sk.Point(x0, y0), sk.Point(x1, y1)],
+        [0xFFFFF9EE, 0xFFF5F1E8, 0xFFE7DCC4], [0.0, 0.55, 1.0],
+        sk.TileMode.kClamp)
+    pt = sk.Paint(AntiAlias=True, Alphaf=alpha / 255.0)
+    pt.setShader(grad)
+    return pt
+
+
+def sign_card(cv, x0, y0, x1, y1, word, sy, alpha=255, word_size=88):
+    """One face of the physical sign: lit paper, printed border, letterpress word."""
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    fade = min(1.0, max(0.0, (sy - 0.03) / 0.30)) * (0.55 + 0.45 * sy)
+    fa = int(alpha * fade)
+    cv.save()
+    cv.translate(cx, cy)
+    cv.scale(1.0, max(0.02, sy))
+    cv.translate(-cx, -cy)
+    cv.drawRRect(rr(x0, y0, x1 - x0, y1 - y0, 10), paper_paint(x0, y0, x1, y1, fa))
+    cv.drawRRect(rr(x0 + 9, y0 + 9, x1 - x0 - 18, y1 - y0 - 18, 6),
+                 paint(0xFFB7A67F, int(fa * 0.55), style=sk.Paint.kStroke_Style, width=2))
+    if sy > 0.25:
+        text(cv, word, cx, cy + 2, size=word_size, color=0xFFFFFFFF,
+             alpha=int(fa * 0.5))
+        text(cv, word, cx, cy - 3, size=word_size, color=DARKTXT, alpha=fa)
+    cv.restore()
+    if sy < 0.9:  # the card's edge, seen mid-flip
+        eh = (1 - sy) * 17
+        cv.drawRRect(rr(x0, cy - eh / 2, x1 - x0, eh, 3),
+                     paint(0xFF8A7350, int(alpha * 0.9)))
+        cv.drawRRect(rr(x0, cy - eh / 2, x1 - x0, 2.5, 1),
+                     paint(0xFFD8C9A3, int(alpha * 0.8)))
+
+
 def star_path(cx, cy, r, rot=-np.pi / 2):
     p = sk.Path()
     for i in range(10):
@@ -224,9 +268,14 @@ def s1(cv, t, f):
 
 
 def sign_flip(cv, t, f, alpha=255):
-    """The CLOSED/OPEN card over plate f5's painted sign. Flip f150-168."""
+    """The hanging sign as an object: chains, a hook, lit paper, a swing."""
     x0, y0, x1, y1 = 770, 438, 1193, 756
-    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+    cx = (x0 + x1) / 2
+    hook = (cx, 292)
+    swing = 0.0
+    if f >= 168:
+        dt = f - 168
+        swing = 0.045 * np.exp(-dt / 60.0) * np.sin(dt / 8.5)
     if f < 150:
         sy, word = 1.0, "CLOSED"
     elif f < 168:
@@ -235,29 +284,36 @@ def sign_flip(cv, t, f, alpha=255):
         sy, word = abs(c), ("CLOSED" if c > 0 else "OPEN")
     else:
         sy, word = 1.0, "OPEN"
+    soft_shadow(cv, x0, y0, x1 - x0, y1 - y0, r=10, dx=14, dy=22, blur=18, alpha=100)
     cv.save()
-    cv.translate(cx, cy)
-    cv.scale(1.0, max(0.02, sy))
-    cv.translate(-cx, -cy)
-    cv.drawRRect(rr(x0, y0, x1 - x0, y1 - y0, 10),
-                 paint(0xFF101319, int(alpha * 0.35)))
-    cv.drawRRect(rr(x0, y0 - 6, x1 - x0, y1 - y0, 10),
-                 paint(PAPER, alpha))
-    if sy > 0.25:
-        text(cv, word, cx, cy - 3, size=88, color=DARKTXT, alpha=alpha)
+    cv.translate(hook[0], hook[1])
+    cv.rotate(float(np.degrees(swing)))
+    cv.translate(-hook[0], -hook[1])
+    # chains: two runs of links from the hook bar to the card's top corners
+    for ax in (x0 + 40, x1 - 40):
+        bx = hook[0] + (ax - hook[0]) * 0.22
+        steps = 9
+        for i in range(steps + 1):
+            q = i / steps
+            lx = bx * (1 - q) + ax * q
+            ly = (hook[1] + 14) * (1 - q) + (y0 + 4) * q
+            cv.drawCircle(lx, ly, 4.6, paint(0xFF2A2E36, alpha))
+            cv.drawCircle(lx - 1.2, ly - 1.2, 1.7, paint(0xFF9AA4B2, alpha))
+    cv.drawCircle(hook[0], hook[1], 9, paint(0xFF2A2E36, alpha))
+    cv.drawCircle(hook[0], hook[1], 9, paint(0xFF9AA4B2, alpha,
+                  style=sk.Paint.kStroke_Style, width=2))
+    sign_card(cv, x0, y0, x1, y1, word, sy, alpha=alpha)
     cv.restore()
     if f >= 168:
         g = min(1.0, (f - 168) / 42.0)
         if g > 0:
             grad = sk.GradientShader.MakeRadial(
-                (cx, cy), 700,
+                (cx, (y0 + y1) / 2), 700,
                 [0xFFFFC98A, 0xFFFFC98A, 0x00FFC98A], [0.0, 0.25, 1.0],
                 sk.TileMode.kClamp)
             pt = sk.Paint(AntiAlias=True, Alphaf=0.16 * g)
             pt.setShader(grad)
             cv.drawRect(sk.Rect.MakeWH(W, H), pt)
-
-
 
 
 # ---------------------------------------------------------------- S2: the name
@@ -464,7 +520,9 @@ def panel_flip(cv, x, y, w, h, f):
     cv.translate(cx, cy)
     cv.scale(1.0, max(0.03, sy))
     cv.translate(-cx, -cy)
-    cv.drawRRect(rr(x0, y0, x1 - x0, y1 - y0, 6), paint(PAPER))
+    cv.drawRRect(rr(x0, y0, x1 - x0, y1 - y0, 6), paper_paint(x0, y0, x1, y1))
+    cv.drawRRect(rr(x0 + 3, y0 + 3, x1 - x0 - 6, y1 - y0 - 6, 4),
+                 paint(0xFFB7A67F, 140, style=sk.Paint.kStroke_Style, width=1))
     if sy > 0.3:
         text(cv, word, cx, cy, size=int((x1 - x0) * 0.21), color=DARKTXT)
     cv.restore()
@@ -528,7 +586,16 @@ def s4(cv, t, f):
         if 2520 <= f < 2600:
             q = min(1.0, (f - 2520) / 10.0)
             r = 90 - 62 * q
-            cv.drawPath(star_path(x + SLOT_W - 34, SLOT_Y + 34, r), paint(RED))
+            sxp, syp = x + SLOT_W - 34, SLOT_Y + 34
+            cv.save()
+            cv.translate(sxp, syp)
+            cv.rotate(-11)
+            cv.translate(-sxp, -syp)
+            cv.drawPath(star_path(sxp + 2, syp + 1, r), paint(RED, 80))
+            cv.drawPath(star_path(sxp, syp, r), paint(RED, 235))
+            cv.drawCircle(sxp, syp, r + 9, paint(RED, 130,
+                          style=sk.Paint.kStroke_Style, width=3))
+            cv.restore()
         if 2530 <= f < 2600:
             p = st.travel(t, 2530 / 60, 2580 / 60)
             draw_cover(cv, NOSTAR, x, SLOT_Y + 500 * p, SLOT_W, SLOT_H,
@@ -674,4 +741,14 @@ def scene(t, frame):
         if frame >= start:
             fn = candidate
     fn(cv, t, frame)
+    gp = sk.Paint(AntiAlias=True, Alphaf=0.5)
+    gp.setBlendMode(sk.BlendMode.kOverlay)
+    cv.drawImageRect(GRAIN[frame % 4], sk.Rect.MakeWH(W, H), sk.SamplingOptions(sk.FilterMode.kLinear), gp)
+    vg = sk.GradientShader.MakeRadial(
+        (W / 2, H / 2), 1180,
+        [0x00000000, 0x00000000, 0x2E000000], [0.0, 0.62, 1.0],
+        sk.TileMode.kClamp)
+    vp = sk.Paint(AntiAlias=True)
+    vp.setShader(vg)
+    cv.drawRect(sk.Rect.MakeWH(W, H), vp)
     return to_array(surf)

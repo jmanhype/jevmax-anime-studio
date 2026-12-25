@@ -53,8 +53,8 @@ mrms = float(np.mean(music ** 2)) ** 0.5
 music *= db(-22) / mrms
 
 voice = np.zeros((N, 2), dtype=np.float32)
-LINES = [(60, "jev60-02.wav"), (400, "jev60-03.wav"), (700, "jev60-04.wav"),
-         (950, "jev60-05.wav"), (1330, "jev60-09.wav"), (1595, "jev60-10.wav")]
+LINES = [(60, "kok60-02.wav"), (400, "kok60-03.wav"), (700, "kok60-04.wav"),
+         (950, "kok60-05.wav"), (1330, "kok60-09.wav"), (1575, "kok60-10.wav")]
 for frame, name in LINES:
     line = read_wav(HERE / "work" / name.replace(".wav", "-16.wav"))
     peak = float(np.abs(line).max())
@@ -73,7 +73,8 @@ bed = music * duck[:, None] + voice
 SLICE = str(A / "slice.wav")
 PING = str(A / "ping.wav")
 RELAY = str(A / "bsb-3061.mp3")
-MUTE = str(A / "bsb-0321.mp3")
+MUTE = str(A / "wet" / "mute-wet.mp3")
+THUD = str(A / "thud.wav")
 ELEC = str(A / "bsb-0026.mp3")
 AIR = str(A / "bsb-1801.mp3")
 AIRS = str(A / "bsb-1800.mp3")
@@ -89,6 +90,8 @@ raw = [
     (AIRS, 51, 318, 0, 0.7, -18, "the star begins to fall"),
     (SLICE, 86, 0, 0, 0.05, -10, "the star lands"),
     (RELAY, 86, 69, 0, 0.3, -16, "the landing ticks"),
+    (THUD, 86, 0, 0, 0.3, -13, "the landing thumps"),
+    (AIRS, 152, 318, 0, 0.7, -19, "the flip whooshes"),
     (AIR, 110, 294, 0, 0.8, -20, "the push-in"),
     (ELEC, 150, 269, 0, 0.5, -14, "the flip starts"),
     (MUTE, 159, 291, 0, 0.4, -12, "the card snaps over"),

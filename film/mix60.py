@@ -42,9 +42,9 @@ mrms = float(np.mean(music ** 2)) ** 0.5
 music *= db(-22) / mrms
 
 voice = np.zeros((N, 2), dtype=np.float32)
-LINES = [(216, "jev60-02.wav"), (534, "jev60-03.wav"), (828, "jev60-04.wav"),
-         (1092, "jev60-05.wav"), (1890, "jev60-06.wav"), (2256, "jev60-07.wav"),
-         (2658, "jev60-08.wav"), (2988, "jev60-09.wav"), (3324, "jev60-10.wav")]
+LINES = [(216, "kok60-02.wav"), (534, "kok60-03.wav"), (845, "kok60-04.wav"),
+         (1092, "kok60-05.wav"), (1890, "kok60-06.wav"), (2256, "kok60-07.wav"),
+         (2658, "kok60-08.wav"), (2988, "kok60-09.wav"), (3324, "kok60-10.wav")]
 for frame, name in LINES:
     src = A / "voice" / name
     tmp = HERE / "work" / (name.replace(".wav", "-16.wav"))
@@ -71,7 +71,10 @@ bed = music * duck[:, None] + voice
 SLICE = str(A / "slice.wav")
 PING = str(A / "ping.wav")
 RELAY = str(A / "bsb-3061.mp3")
-MUTE = str(A / "bsb-0321.mp3")
+MUTE = str(A / "wet" / "mute-wet.mp3")
+RELAYW = str(A / "wet" / "relay-wet.mp3")
+PAGEW = str(A / "wet" / "page-wet.mp3")
+THUD = str(A / "thud.wav")
 ELEC = str(A / "bsb-0026.mp3")
 AIR = str(A / "bsb-1801.mp3")
 AIRS = str(A / "bsb-1800.mp3")
@@ -88,6 +91,7 @@ raw = [
     (AIRS, 51, 318, 0, 0.7, -18, "the star begins to fall"),
     (SLICE, 86, 0, 0, 0.05, -10, "the star lands"),
     (RELAY, 86, 69, 0, 0.3, -16, "the landing ticks"),
+    (THUD, 86, 0, 0, 0.3, -13, "the landing thumps"),
     (AIR, 110, 294, 0, 0.8, -20, "the push-in"),
     (ELEC, 150, 269, 0, 0.5, -14, "the flip starts"),
     (MUTE, 159, 291, 0, 0.4, -12, "the card snaps over"),
@@ -107,7 +111,8 @@ raw = [
     (SLICE, 1513, 0, 0, 0.05, -14, "the dawn crossfade"),
     (RELAY, 2460, 69, 0, 0.4, -10, "the wrong frame stops the line"),
     (SLICE, 2490, 0, 0, 0.05, -12, "the ring circles the miss"),
-    (RELAY, 2520, 69, 0, 0.5, -6, "the star stamps the frame"),
+    (RELAYW, 2520, 69, 0, 0.9, -6, "the star stamps the frame"),
+    (PAGEW, 2520, 133, 0, 0.6, -12, "the stamp slaps the paper"),
     (AIRS, 2555, 318, 0, 0.7, -16, "the ejected frame falls"),
     (TRIG, 2600, 81, 0, 0.3, -13, "the corrected frame lands"),
     (SLICE, 2620, 0, 0, 0.05, -15, "the drift line arrives"),
@@ -121,6 +126,7 @@ raw = [
     (SLICE, 3420, 0, 0, 0.05, -13, "the counter takes the center"),
     (SLICE, 3480, 0, 0, 0.05, -19, "the repo line arrives"),
     (ELEC, 3588, 269, 0, 0.6, -15, "the projector stops"),
+    (AIRS, 152, 318, 0, 0.7, -19, "the flip whooshes"),
 ]
 raw += [(SLICE, 266 + i * 6, 0, 0, 0.04, -18, "a grid cell draws in") for i in range(6)]
 raw += [(TRIG, 329 + i * 6, 81, 0, 0.3, -16, "a strip frame fills") for i in range(6)]
