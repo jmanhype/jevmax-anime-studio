@@ -1,3 +1,19 @@
+# Jevmax Anime Studio — launch film treatment (v3, current)
+
+The shipped film. 60.000 s, 1920×1080, 60 fps, narrated. Built after a frame-by-frame
+dissection of Cinetic's own 60-second launch film (67 picture changes, 27 reading windows,
+64 sound contacts): script first (`SCRIPT-60.md`), a 50-event edit map (`edit60.json`)
+rehearsed with the plan tool before any picture, kinetic type on the real Skia/HarfBuzz
+stack, a score retimed to a frame-exact grid, 93 verified sound contacts.
+
+The human sentence is unchanged from v2 below. The graphic system grows up: the counter
+and Mika's red star are the two carries — the star falls, becomes her hairpin, stamps the
+frame QC rejects, and closes the film; the counter opens it, teaches 24 frames = 1 second,
+and lands on exactly 3,600. The demonstration is the studio itself: one typed brief becomes
+a bible, boards, a playing shot, six departments, a rejected frame, and the count.
+
+---
+
 # Jevmax Anime Studio — launch film treatment
 
 Cinetic Studio production. Directed under Jay's gate: Anthropic models only, max effort.

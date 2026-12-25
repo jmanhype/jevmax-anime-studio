@@ -3,3 +3,8 @@ film/.venv/
 film/work/
 film/audio/*.mp3
 __pycache__/
+film/demo-study/
+film/audio/monolithic-180.wav
+film/audio/voice/
+film/work-plan.json
+film/edit60-review.json

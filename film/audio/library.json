@@ -61,6 +61,192 @@
       "terms": "Recorded for this film",
       "tags": "tone resolve",
       "hit_ms": 5.0
+    },
+    "projector": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 56.813333,
+      "sha256": "59aa061e51cb611c09c08f7a9e02d2460982e195e00f00dc3a54c5cf8fbad6e5",
+      "file": "bsb-2824.mp3",
+      "credit": "BigSoundBank — 8mm projector",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "projector film mechanical loop",
+      "source": "https://bigsoundbank.com/8mm-projector-2-s2824.html",
+      "hit_ms": null
+    },
+    "winder": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 3.053333,
+      "sha256": "6402468d8eea36d5e180b59bb1aa6a14d11bec67135b6d2d437a553c456b1509",
+      "file": "bsb-2668.mp3",
+      "credit": "BigSoundBank — Mechanical winder",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "mechanical winder clicks counter",
+      "source": "https://bigsoundbank.com/winder-7-s2668.html",
+      "hit_ms": null
+    },
+    "pageflip": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "duration": 0.634938,
+      "sha256": "bbfe308e17db4bcd402d07c69447c31ec351dc9d4143f8d93c4e567d4c1ac8d5",
+      "file": "bsb-0164.mp3",
+      "credit": "BigSoundBank — Turned page",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "paper page flip",
+      "source": "https://bigsoundbank.com/turned-page-s0164.html",
+      "hit_ms": null
+    },
+    "mute-switch": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 2
+      },
+      "duration": 2.928925,
+      "sha256": "fa92881d360d0644c3225bb06df957bdd33e65276302aa8bc97111efd8204ce0",
+      "file": "bsb-0321.mp3",
+      "credit": "BigSoundBank — Switch",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "switch click latch",
+      "source": "https://bigsoundbank.com/switch-5-s0321.html",
+      "hit_ms": null
+    },
+    "electric-switch": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "44100",
+        "channels": 1
+      },
+      "duration": 6.08805,
+      "sha256": "f2a9e3ac4c5997df91e8637ce04827f452a8bfabb05a77af86f66b9c0c8db23f",
+      "file": "bsb-0026.mp3",
+      "credit": "BigSoundBank — Electric switch",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "electric switch snap",
+      "source": "https://bigsoundbank.com/electric-switch-s0026.html",
+      "hit_ms": null
+    },
+    "airpass": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 2,
+        "side_data_list": [
+          {}
+        ]
+      },
+      "duration": 0.805229,
+      "sha256": "471bc1be9527a1ea133ec221cfa93ef0457af19013350f49f1f89c84ea0c52b1",
+      "file": "bsb-1801.mp3",
+      "credit": "BigSoundBank — Air pass",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "whoosh air pass",
+      "source": "https://bigsoundbank.com/whoosh-8-s1801.html",
+      "hit_ms": null
+    },
+    "airpass-short": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 2,
+        "side_data_list": [
+          {}
+        ]
+      },
+      "duration": 0.886729,
+      "sha256": "b84657e46cf64626a13cfa2f2884d07502e0b0fbe2d7a341f322038a684ab94e",
+      "file": "bsb-1800.mp3",
+      "credit": "BigSoundBank — Short air pass",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "whoosh short",
+      "source": "https://bigsoundbank.com/whoosh-7-s1800.html",
+      "hit_ms": null
+    },
+    "spacebar": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 1.037333,
+      "sha256": "b1d7de444540373872d2556adf95e30d71822e0eb46724544ec6916a6a29be2d",
+      "file": "bsb-2843.mp3",
+      "credit": "BigSoundBank — Typewriter space bar",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "typewriter key clack",
+      "source": "https://bigsoundbank.com/typewriter-space-s2843.html",
+      "hit_ms": null
+    },
+    "camera-trigger": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 0.437333,
+      "sha256": "825bf2c531a585d1287fc6bee86e6c6e608485f0389c3f214ec24713db2eaa38",
+      "file": "bsb-2394.mp3",
+      "credit": "BigSoundBank — Camera trigger",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "camera shutter trigger",
+      "source": "https://bigsoundbank.com/trigger-of-camera-1-s2394.html",
+      "hit_ms": null
+    },
+    "pencil": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 10.8272,
+      "sha256": "6d9b660eb04bd8ccf5af9aaa1186a796b8dabaa35fedc89f3318c13899116295",
+      "file": "bsb-3233.mp3",
+      "credit": "BigSoundBank — Pencil sketch",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "pencil drawing sketch",
+      "source": "https://bigsoundbank.com/pencil-2-s3233.html",
+      "hit_ms": null
+    },
+    "relay": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 3.0992,
+      "sha256": "8c55aff2d43a682494c84fbfce0fb8b84ebd084d9bd726b681fa00cab215b61a",
+      "file": "bsb-3061.mp3",
+      "credit": "BigSoundBank — Industrial relay",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "relay industrial switch clunk",
+      "source": "https://bigsoundbank.com/industrial-switch-1-s3061.html",
+      "hit_ms": null
+    },
+    "slide-projector": {
+      "audio": {
+        "codec_name": "mp3",
+        "sample_rate": "48000",
+        "channels": 1
+      },
+      "duration": 73.613333,
+      "sha256": "5e319ec0b2be8629f7a68f7e01faab8f0f2f2d4e72a8b6292b04e97f2834c03c",
+      "file": "bsb-2964.mp3",
+      "credit": "BigSoundBank — Slide projector",
+      "terms": "CC0 1.0, https://bigsoundbank.com/licenses.html",
+      "tags": "projector slide advance",
+      "source": "https://bigsoundbank.com/slide-projector-2-s2964.html",
+      "hit_ms": null
     }
   }
 }

@@ -58,13 +58,15 @@ Credits for every department, his and the upstream bench: `CREDITS.md`.
 [`examples/01-first-shot.md`](examples/01-first-shot.md) — one original shot specced end to end the way the
 skill runs it. Finished episodes join the folder as they are made; nothing is listed before it exists.
 
-![The studio launch film — 24 seconds, every frame counted](assets/film.webp)
+![The studio launch film — 60 seconds, every frame counted](assets/film.webp)
 
-The launch film above is a real Cinetic Studio production: a written treatment, the studio's own
-effects toolbox, a licensed score cut to the picture on a beat grid, placed sound effects, and a
-review pass on the decoded export. Full picture + sound: [`assets/film.mp4`](assets/film.mp4)
-(1920×1080, 60 fps, 24.0 s). The code that builds it lives in [`film/`](film/) — the film and the
-code to change it. The still strip it was cut from is `assets/film-strip.webp`.
+The launch film above is a real Cinetic Studio production: a script and a 50-event edit map
+rehearsed before a single frame rendered, narration in the owner's standing voice, a licensed
+score retimed to a frame-exact beat grid and arranged on picture changes, 93 placed sound
+effects, and a measured review pass on the decoded export. Full picture + sound:
+[`assets/film.mp4`](assets/film.mp4) (1920×1080, 60 fps, 60.0 s). The code that builds it lives
+in [`film/`](film/) — the film and the code to change it. The still strip it was cut from is
+`assets/film-strip.webp`.
 
 ## Use it
 

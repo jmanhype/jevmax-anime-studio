@@ -1,0 +1,432 @@
+[
+ {
+  "carry": "the counter",
+  "frame": 0,
+  "kind": "action",
+  "label": "Counter starts at 0000 on black; first tick",
+  "motion": "start"
+ },
+ {
+  "carry": "the sprocket edge",
+  "frame": 18,
+  "kind": "effect",
+  "label": "A sprocket row slides in; frame one is empty",
+  "motion": "slide"
+ },
+ {
+  "carry": "the red star",
+  "frame": 51,
+  "kind": "result",
+  "label": "The red star drops into the empty frame and becomes a hairpin",
+  "motion": "drop and settle"
+ },
+ {
+  "carry": "the sign",
+  "frame": 110,
+  "kind": "action",
+  "label": "Push toward the sign in her hand: CLOSED",
+  "motion": "push in"
+ },
+ {
+  "carry": "the sign's top edge",
+  "frame": 150,
+  "kind": "action",
+  "label": "Her thumb starts the flip",
+  "motion": "lift"
+ },
+ {
+  "carry": "the flip motion",
+  "frame": 168,
+  "kind": "result",
+  "label": "OPEN lands; the light comes up",
+  "motion": "flip"
+ },
+ {
+  "carry": "the ring",
+  "frame": 210,
+  "kind": "effect",
+  "label": "The O of OPEN rings out into a registration mark",
+  "motion": "expand"
+ },
+ {
+  "carry": "the grid",
+  "frame": 260,
+  "kind": "action",
+  "label": "Registration marks multiply into a grid of frames",
+  "motion": "multiply"
+ },
+ {
+  "carry": "strip frame three, the relief face",
+  "frame": 323,
+  "kind": "result",
+  "label": "The grid becomes the film strip; six frames visible",
+  "motion": "assemble"
+ },
+ {
+  "carry": "the counter",
+  "frame": 379,
+  "kind": "result",
+  "label": "The strip settles; the counter reads 0379",
+  "motion": "register"
+ },
+ {
+  "carry": "the star settles as the accent",
+  "frame": 418,
+  "kind": "brand",
+  "label": "Name the studio",
+  "line": "Jevmax Anime Studio",
+  "motion": "unfold",
+  "read_until": 545,
+  "readable": 454,
+  "role": "name",
+  "sample": 480
+ },
+ {
+  "carry": "the opening phrase slides over to make room",
+  "frame": 488,
+  "kind": "copy",
+  "label": "What runs it",
+  "line": "one skill",
+  "motion": "reflow",
+  "read_until": 600,
+  "readable": 515,
+  "role": "subject",
+  "sample": 545
+ },
+ {
+  "carry": "the line's baseline",
+  "frame": 551,
+  "kind": "copy",
+  "label": "The claim grows",
+  "line": "one skill, one studio",
+  "motion": "extend",
+  "read_until": 665,
+  "readable": 575,
+  "role": "claim",
+  "sample": 580
+ },
+ {
+  "carry": "the caret",
+  "frame": 610,
+  "kind": "action",
+  "label": "The line's caret becomes a typing caret on a blank brief page",
+  "motion": "transfer"
+ },
+ {
+  "carry": "the typed line",
+  "frame": 633,
+  "kind": "action",
+  "label": "Type the prompt",
+  "line": "A clerk flips the sign at dawn.",
+  "motion": "type",
+  "read_until": 800,
+  "readable": 700,
+  "role": "prompt",
+  "sample": 745
+ },
+ {
+  "carry": "the page edge",
+  "frame": 760,
+  "kind": "result",
+  "label": "The brief folds into a bible page; the character sheet draws itself",
+  "motion": "fold and draw"
+ },
+ {
+  "carry": "the red star",
+  "frame": 850,
+  "kind": "action",
+  "label": "Hair, face and uniform resolve in layers; the star hairpin lands last",
+  "motion": "resolve"
+ },
+ {
+  "carry": "the margin line",
+  "frame": 935,
+  "kind": "copy",
+  "label": "Name the character in the bible margin",
+  "line": "MIKA \u2014 KONBINI CLERK",
+  "motion": "write in",
+  "read_until": 1060,
+  "readable": 960,
+  "role": "detail",
+  "sample": 1000
+ },
+ {
+  "carry": "the panel border",
+  "frame": 1039,
+  "kind": "action",
+  "label": "The bible page becomes storyboard panels",
+  "motion": "reframe"
+ },
+ {
+  "carry": "the counter counting in frames",
+  "frame": 1100,
+  "kind": "action",
+  "label": "Panels fill one by one, stepped at 24 frames a second",
+  "motion": "fill"
+ },
+ {
+  "carry": "the flip",
+  "frame": 1192,
+  "kind": "result",
+  "label": "The boarded shot plays inside the panel: the flip, on twos",
+  "motion": "play stepped"
+ },
+ {
+  "carry": "the panel edge",
+  "frame": 1301,
+  "kind": "copy",
+  "label": "The timing rule",
+  "line": "drawn on twos, counted on ones",
+  "motion": "settle",
+  "read_until": 1445,
+  "readable": 1330,
+  "role": "detail",
+  "sample": 1380
+ },
+ {
+  "carry": "the sign",
+  "frame": 1405,
+  "kind": "action",
+  "label": "The panel expands to full frame; the shot plays smooth",
+  "motion": "expand"
+ },
+ {
+  "carry": "the red star",
+  "frame": 1513,
+  "kind": "result",
+  "label": "OPEN at dawn, full colour: the finished shot; the star pulses once",
+  "motion": "play"
+ },
+ {
+  "frame": 1560,
+  "kind": "action",
+  "label": "The camera drifts across the dawn frame; the counter ticks in the corner",
+  "carry": "the counter",
+  "motion": "drift"
+ },
+ {
+  "frame": 1680,
+  "kind": "effect",
+  "label": "Copies of the frame begin to form beneath it",
+  "carry": "the frame edge",
+  "motion": "gather"
+ },
+ {
+  "carry": "the frame",
+  "frame": 1800,
+  "kind": "action",
+  "label": "The finished frame duplicates into a row of six stations",
+  "motion": "duplicate"
+ },
+ {
+  "carry": "the ink line",
+  "frame": 1860,
+  "kind": "effect",
+  "label": "BIBLE: the frame's drawing re-inks itself",
+  "motion": "re-ink"
+ },
+ {
+  "carry": "the station baseline",
+  "frame": 1935,
+  "kind": "copy",
+  "label": "First department",
+  "line": "BIBLE",
+  "motion": "arrive",
+  "read_until": 2035,
+  "readable": 1955,
+  "role": "department",
+  "sample": 1979
+ },
+ {
+  "carry": "the sign's rectangle",
+  "frame": 1980,
+  "kind": "effect",
+  "label": "STAGING: flat shapes slide into depth",
+  "motion": "slide into depth"
+ },
+ {
+  "carry": "the station baseline",
+  "frame": 2055,
+  "kind": "copy",
+  "label": "Second department",
+  "line": "STAGING",
+  "motion": "arrive",
+  "read_until": 2155,
+  "readable": 2075,
+  "role": "department",
+  "sample": 2099
+ },
+ {
+  "carry": "the red star",
+  "frame": 2100,
+  "kind": "effect",
+  "label": "COLOUR: grey fills with dawn colour; the star turns red",
+  "motion": "fill"
+ },
+ {
+  "carry": "the station baseline",
+  "frame": 2175,
+  "kind": "copy",
+  "label": "Third department",
+  "line": "COLOUR",
+  "motion": "arrive",
+  "read_until": 2275,
+  "readable": 2195,
+  "role": "department",
+  "sample": 2219
+ },
+ {
+  "carry": "the flip",
+  "frame": 2220,
+  "kind": "effect",
+  "label": "MOTION: the flip replays, stepped then smooth",
+  "motion": "replay"
+ },
+ {
+  "carry": "the station baseline",
+  "frame": 2295,
+  "kind": "copy",
+  "label": "Fourth department",
+  "line": "MOTION",
+  "motion": "arrive",
+  "read_until": 2395,
+  "readable": 2315,
+  "role": "department",
+  "sample": 2339
+ },
+ {
+  "carry": "the spike",
+  "frame": 2340,
+  "kind": "effect",
+  "label": "SOUND: a waveform draws under the frame; the flip's click is a spike",
+  "motion": "draw"
+ },
+ {
+  "carry": "the station baseline",
+  "frame": 2415,
+  "kind": "copy",
+  "label": "Fifth department",
+  "line": "SOUND",
+  "motion": "arrive",
+  "read_until": 2515,
+  "readable": 2435,
+  "role": "department",
+  "sample": 2459
+ },
+ {
+  "carry": "the wrong frame",
+  "frame": 2460,
+  "kind": "action",
+  "label": "QC: the frames advance; one is wrong, the apron flashes white",
+  "motion": "advance and catch"
+ },
+ {
+  "carry": "the star stamp",
+  "frame": 2520,
+  "kind": "result",
+  "label": "The red star stamps the bad frame; it slides out of the line",
+  "motion": "stamp and eject"
+ },
+ {
+  "carry": "the frame edge",
+  "frame": 2580,
+  "kind": "action",
+  "label": "The corrected frame slides back in, apron black",
+  "motion": "return"
+ },
+ {
+  "carry": "the station baseline",
+  "frame": 2620,
+  "kind": "copy",
+  "label": "The QC rule",
+  "line": "DRIFT GETS SENT BACK",
+  "motion": "settle",
+  "read_until": 2765,
+  "readable": 2645,
+  "role": "proof",
+  "sample": 2660
+ },
+ {
+  "carry": "the frames",
+  "frame": 2700,
+  "kind": "action",
+  "label": "Twenty-four frames of the flip fan out in a row",
+  "motion": "fan out"
+ },
+ {
+  "carry": "the second marker",
+  "frame": 2760,
+  "kind": "result",
+  "label": "The row compresses into one second",
+  "line": "24 frames = 1 second",
+  "motion": "compress",
+  "read_until": 2925,
+  "readable": 2790,
+  "role": "proof",
+  "sample": 2850
+ },
+ {
+  "carry": "the counter",
+  "frame": 2880,
+  "kind": "action",
+  "label": "Seconds multiply into a minute bar; the counter spins up",
+  "motion": "multiply"
+ },
+ {
+  "carry": "the strip",
+  "frame": 2980,
+  "kind": "copy",
+  "label": "The promise over the full strip flying by",
+  "line": "NOTHING SHIPS UNCHECKED.",
+  "motion": "fly past",
+  "read_until": 3185,
+  "readable": 3010,
+  "role": "promise",
+  "sample": 3090
+ },
+ {
+  "carry": "the counter landing",
+  "frame": 3120,
+  "kind": "result",
+  "label": "The strip resolves into this film's own timeline: 3,600 frames",
+  "motion": "resolve"
+ },
+ {
+  "carry": "the red star",
+  "frame": 3240,
+  "kind": "brand",
+  "label": "The banner composition settles; the star takes its place in the lockup",
+  "motion": "settle"
+ },
+ {
+  "carry": "the mark's baseline",
+  "frame": 3330,
+  "kind": "copy",
+  "label": "The tagline under the mark",
+  "line": "every frame counted",
+  "motion": "arrive",
+  "read_until": 3600,
+  "readable": 3355,
+  "role": "tagline",
+  "sample": 3380
+ },
+ {
+  "carry": "the counter at rest",
+  "frame": 3420,
+  "kind": "result",
+  "label": "The counter lands on 3600 and stops; the last tick is audible",
+  "motion": "land"
+ },
+ {
+  "carry": "the mark",
+  "frame": 3480,
+  "kind": "brand",
+  "label": "Repository and handles under the mark",
+  "line": "github.com/jmanhype/jevmax-anime-studio",
+  "motion": "settle",
+  "read_until": 3600,
+  "readable": 3500,
+  "role": "credit",
+  "sample": 3540
+ }
+]

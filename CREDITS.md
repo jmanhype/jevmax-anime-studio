@@ -40,21 +40,31 @@ Made for this repo on 2026-12-25, AI-generated on Jay's order and inspected fram
 - `assets/cards/` — six department cards (bible, staging, colour, motion, sound, qc) sliced from one grid.
   Known nit, recorded honestly: on the colour card her apron is still white — the drawing is mid-colouring,
   which is what the card depicts.
-- `assets/film.webp` / `assets/film.mp4` — the studio launch film, Cinetic's first real job here
-  (2026-12-25), directed by an Anthropic model at max effort per Jay's gate, built entirely from
-  code (`film/scene.py` on Cinetic's `stage.py`/`fx.py`; every frame a pure function of t).
-  24.0 s, 1920×1080, 60 fps. Five beats: the sign flip lands with EVERY FRAME; six frames rush past
-  and stop dead — COUNTED.; six department bands resolve — ONE SKILL.; the dawn frame resolves
-  coarse to final — NOTHING SHIPS UNCHECKED.; the banner is the end mark. Export verified on the
-  decoded file: −14.3 LUFS integrated, −1.5 dBTP, cue peaks within 0.4 ms of their frames.
+- `assets/film.webp` / `assets/film.mp4` — the studio launch film, v3 (2026-12-25), built with
+  Cinetic Studio under Jay's gate (Anthropic models only, max effort). The owner rejected v1
+  (8 s, silent, a PIL compositor piece) on sight and then ordered v2's 24 s superseded by the
+  full 60 seconds at Cinetic's own demo standard. v3 was made the way the demo was: script
+  first (`film/SCRIPT-60.md`), a 50-event edit map (`film/edit60.json`) rehearsed with
+  `review.py --plan` before rendering (16 lines, 26.7 s of clear reading, no flags), picture
+  drawn with Cinetic's stage/kinetic/lettering stack (Skia + HarfBuzz) in `film/scene60.py`,
+  mixed in `film/mix60.py`. 60.000 s, 1920×1080, 60 fps, 3,600 frames. Two carries run the
+  whole film: Mika's red star (falling star → hairpin → QC stamp → end-mark) and the frame
+  counter (first frame → 24 frames = 1 second → the closing 3,600).
+  Narration: Caramel-2, the owner's standing voice, nine lines recorded on his MacBook.
   Music: "Monolithic" by Nihilore — https://www.nihilore.com/drum-n-bass — CC BY 4.0
-  (https://creativecommons.org/licenses/by/4.0/; licence: https://www.nihilore.com/license).
-  The arrangement is two landmarks of the track cut on its own beat grid; the film ends where the
-  record ends. Effects: "Holga shuttersound" by Doitashimashite (public domain dedication,
-  https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg); the band slice and the resolve
-  tone were synthesized in project (ffmpeg) and are credited as recorded for this film.
-  An earlier v1 (8 s, silent, a PIL compositor piece, `assets/build_film.py`) shipped first and was
-  rejected by the owner the same night; v2 replaced it. The still strip is `assets/film-strip.webp`.
+  (https://creativecommons.org/licenses/by/4.0/; licence: https://www.nihilore.com/license),
+  retimed from 176 to 180 BPM so one beat is exactly 20 frames, and arranged in four landmarks
+  cut on picture changes (source 0.0 / 150.0 / 255.0 / 398.0 s of the retimed copy).
+  Effects: 93 placed contacts, every one verified against its frame. BigSoundBank (CC0 1.0,
+  https://bigsoundbank.com/licenses.html): 8mm projector, mechanical winder, turned page,
+  switch, electric switch, two air passes, typewriter space bar, camera trigger, pencil
+  sketch, industrial relay, slide projector. "Holga shuttersound" by Doitashimashite (public
+  domain dedication, https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg). The
+  counter tick and the resolve tone were synthesized in project (ffmpeg).
+  Export verified on the decoded file: −14.4 LUFS integrated, −1.7 dBTP true peak, no black
+  segment of 0.5 s or longer. (One correction to v2's entry, which this replaces: its claim
+  that "the film ends where the record ends" was wrong — v2's last landmark played the source
+  to 420.15 s of a 434.02 s track under a fade.)
 
 ## Clips and stills
 
