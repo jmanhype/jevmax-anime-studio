@@ -28,4 +28,4 @@ Kept verbatim in substance from upstream: ground rules, timing in frames (§4), 
 ## Status
 
 First commit 2026-12-25; published the same night on Jay's order to [github.com/jmanhype/jevmax-anime-studio](https://github.com/jmanhype/jevmax-anime-studio) (public, `main`).
-The skill file is not yet installed over the copies at `~/workspace/custom-skills/anime-studio/` or `~/.claude/skills/anime-studio/` — swapping the live skill for the fork is a separate, explicit step.
+Installed as the live skill on Jay's order 2026-12-25: the fork's `SKILL.md` (SHA-256 `5b1f459b…a1578`) now sits at `~/workspace/custom-skills/anime-studio/`, `~/.claude/skills/anime-studio/`, and `/Users/muse_agent/.claude/skills/anime-studio/` on the MacBook Pro — all hash-verified. The pristine upstream copy is preserved untouched at `~/workspace/anime-studio-intake/SKILL.md` (SHA-256 `fe155fe0…9ee6`).
