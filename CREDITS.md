@@ -40,12 +40,21 @@ Made for this repo on 2026-12-25, AI-generated on Jay's order and inspected fram
 - `assets/cards/` — six department cards (bible, staging, colour, motion, sound, qc) sliced from one grid.
   Known nit, recorded honestly: on the colour card her apron is still white — the drawing is mid-colouring,
   which is what the card depicts.
-- `assets/film.webp` / `assets/film.mp4` — the animated film piece: Cinetic's first job in this studio
-  (2026-12-25), directed by an Anthropic model at max effort per Jay's gate, built entirely from code
-  (`assets/build_film.py`, every frame a pure function of t). 8.0 s, 1280×720, 24 fps, seamless loop
-  (measured seam 0.00; longest freeze 0.62 s, the title hold). The six strip frames play in order, the
-  title lands word by word, the picture settles back to its opening. Silent. The still strip it plays
-  from is `assets/film-strip.webp`.
+- `assets/film.webp` / `assets/film.mp4` — the studio launch film, Cinetic's first real job here
+  (2026-12-25), directed by an Anthropic model at max effort per Jay's gate, built entirely from
+  code (`film/scene.py` on Cinetic's `stage.py`/`fx.py`; every frame a pure function of t).
+  24.0 s, 1920×1080, 60 fps. Five beats: the sign flip lands with EVERY FRAME; six frames rush past
+  and stop dead — COUNTED.; six department bands resolve — ONE SKILL.; the dawn frame resolves
+  coarse to final — NOTHING SHIPS UNCHECKED.; the banner is the end mark. Export verified on the
+  decoded file: −14.3 LUFS integrated, −1.5 dBTP, cue peaks within 0.4 ms of their frames.
+  Music: "Monolithic" by Nihilore — https://www.nihilore.com/drum-n-bass — CC BY 4.0
+  (https://creativecommons.org/licenses/by/4.0/; licence: https://www.nihilore.com/license).
+  The arrangement is two landmarks of the track cut on its own beat grid; the film ends where the
+  record ends. Effects: "Holga shuttersound" by Doitashimashite (public domain dedication,
+  https://commons.wikimedia.org/wiki/File:Holga_shuttersound.ogg); the band slice and the resolve
+  tone were synthesized in project (ffmpeg) and are credited as recorded for this film.
+  An earlier v1 (8 s, silent, a PIL compositor piece, `assets/build_film.py`) shipped first and was
+  rejected by the owner the same night; v2 replaced it. The still strip is `assets/film-strip.webp`.
 
 ## Clips and stills
 

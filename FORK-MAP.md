@@ -55,3 +55,9 @@ the fork: what Jay already owns, stage by stage, against what the upstream skill
 
 - Repo art added: `assets/banner.webp`, `assets/film.webp`, `assets/social-preview.png`, `assets/cards/` (6) — Mika from examples/01; one cards grid re-run for uniform drift; colour-card nit in CREDITS.md.
 - **Cinetic Studio installed on this VM** (Jay's order): `~/.claude/skills/cinetic-studio/` and `~/workspace/custom-skills/cinetic-studio/`, 672K, from Leonxlnx/cinetic commit `3f7836b` (2026-12-19), MIT. Scripts scanned: URL parsing only, no outbound calls. Wired into the fork as the motion-design department under Jay's gate — **Anthropic models only (Opus 5.6 / Fable 5.2), max effort**.
+
+## Update 2026-12-25 (the launch film, redone properly)
+
+- v1 of the film (PIL compositor, silent) was rejected by Jay: "nowhere near" Cinetic's 60 s showcase, no audio. Owned: it had skipped the Cinetic workflow entirely.
+- v2 built the Cinetic way: treatment first (`film/TREATMENT.md`), effects toolbox opened before storyboarding, score auditioned from the catalog (Monolithic by Nihilore won over Scott Buckley's Awakening for the counting rule), picture rendered by `stage.py` at 1920×1080/60, cut on the track's beat grid (`music_cut` landmarks), 12 placed cues verified by contact measurements, two-pass loudness −14.3 LUFS / −1.5 dBTP, tempo + review passes on the decoded export. Four takes: star placement fixed by measuring the actual frame (visual grounding), Beat 3 dead air fixed with a slow push, Beat 5 hold trimmed to a ~1.2 s clean ending.
+- Score/effects are indexed in `film/audio/library.json` with credit forms; the two MP3s are gitignored (re-fetch from the credited sources).

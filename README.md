@@ -58,7 +58,13 @@ Credits for every department, his and the upstream bench: `CREDITS.md`.
 [`examples/01-first-shot.md`](examples/01-first-shot.md) — one original shot specced end to end the way the
 skill runs it. Finished episodes join the folder as they are made; nothing is listed before it exists.
 
-![The example shot as a film strip](assets/film.webp)
+![The studio launch film — 24 seconds, every frame counted](assets/film.webp)
+
+The launch film above is a real Cinetic Studio production: a written treatment, the studio's own
+effects toolbox, a licensed score cut to the picture on a beat grid, placed sound effects, and a
+review pass on the decoded export. Full picture + sound: [`assets/film.mp4`](assets/film.mp4)
+(1920×1080, 60 fps, 24.0 s). The code that builds it lives in [`film/`](film/) — the film and the
+code to change it. The still strip it was cut from is `assets/film-strip.webp`.
 
 ## Use it
 
@@ -75,8 +81,10 @@ departments will be missing — the skill is written for his stack, and says so.
   the one nit (a still-white apron on the colour card, mid-colouring as depicted) is recorded in `CREDITS.md`.
   Setting the social preview on GitHub itself is a repo-settings click only the owner can make.
 - Cinetic added as a department the same night, under the owner's gate: Anthropic models only
-  (Opus 5.6 / Fable 5.2), max effort. Its first job is the film above: `assets/film.mp4`, built from
-  code by `assets/build_film.py`, loop seam measured at 0.00.
+  (Opus 5.6 / Fable 5.2), max effort. Its first job shipped twice: v1 (a quick silent compositor
+  piece, `assets/build_film.py`) was rejected by the owner on sight — "nowhere near" Cinetic's own
+  launch film, and silent. v2 is the film above: the full Cinetic workflow, with sound, reviewed
+  against Cinetic's 60-second showcase before it shipped. Details in `CREDITS.md` and `film/`.
 - The two Grok bots briefed on the upstream skill (2026-12-25) have not yet been re-briefed on the fork.
 
 ## Licence

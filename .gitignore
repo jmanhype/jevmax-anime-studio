@@ -1,1 +1,5 @@
 assets-raw/
+film/.venv/
+film/work/
+film/audio/*.mp3
+__pycache__/
