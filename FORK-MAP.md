@@ -50,3 +50,8 @@ the fork: what Jay already owns, stage by stage, against what the upstream skill
 - MacBook Pro: installed at `/Users/muse_agent/.claude/skills/anime-studio/SKILL.md`, hash-verified;
   dedicated project at `/Users/muse_agent/projects/anime-studio`.
 - Grok bots (Creator Growth, Studio) briefed on the upstream skill and confirmed, 2026-12-25.
+
+## Update 2026-12-25 (later the same night)
+
+- Repo art added: `assets/banner.webp`, `assets/film.webp`, `assets/social-preview.png`, `assets/cards/` (6) — Mika from examples/01; one cards grid re-run for uniform drift; colour-card nit in CREDITS.md.
+- **Cinetic Studio installed on this VM** (Jay's order): `~/.claude/skills/cinetic-studio/` and `~/workspace/custom-skills/cinetic-studio/`, 672K, from Leonxlnx/cinetic commit `3f7836b` (2026-12-19), MIT. Scripts scanned: URL parsing only, no outbound calls. Wired into the fork as the motion-design department under Jay's gate — **Anthropic models only (Opus 5.6 / Fable 5.2), max effort**.
