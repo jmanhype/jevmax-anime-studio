@@ -1,5 +1,7 @@
 # Jevmax Anime Studio
 
+![Jevmax Anime Studio — Mika at the konbini door at dawn](assets/banner.webp)
+
 One skill that runs a small anime studio out of a single chat — on the stack its owner actually has.
 
 It turns an idea into a finished anime shot or short episode: story, character bibles with locked identity,
@@ -46,6 +48,7 @@ The full method, the timing tables and the troubleshooting page live in the skil
 | Effects / clean-up | Sakuga VFX, Video2X, RIFE |
 | Voice | Caramel-2 first; GPT-SoVITS where a consented clone is the job |
 | Music | YuE2 lane, ACE-Step 1.5 |
+| Motion design / assemblies | Cinetic Studio — code-built films, Anthropic models only at max effort (Jay's gate) |
 | Edit / QC | HyperFrames + ffmpeg; SGFLIX QC validate + visual-take QC |
 
 Credits for every department, his and the upstream bench: `CREDITS.md`.
@@ -54,6 +57,8 @@ Credits for every department, his and the upstream bench: `CREDITS.md`.
 
 [`examples/01-first-shot.md`](examples/01-first-shot.md) — one original shot specced end to end the way the
 skill runs it. Finished episodes join the folder as they are made; nothing is listed before it exists.
+
+![The example shot as a film strip](assets/film.webp)
 
 ## Use it
 
@@ -65,8 +70,12 @@ departments will be missing — the skill is written for his stack, and says so.
 
 - 2026-12-25: forked, published, and installed as the owner's live anime-studio skill on his VM and MacBook
   Pro (hash-verified copies; the pristine upstream file is preserved separately).
-- Assets (banner, cards, preview art) are the one piece of the upstream repo's shape not yet mirrored —
-  they wait on the owner's go, because making them is generation.
+- Repo art made 2026-12-25 on the owner's order: `assets/banner.webp`, `assets/film.webp`,
+  `assets/social-preview.png`, and six department cards in `assets/cards/` — all inspected before commit;
+  the one nit (a still-white apron on the colour card, mid-colouring as depicted) is recorded in `CREDITS.md`.
+  Setting the social preview on GitHub itself is a repo-settings click only the owner can make.
+- Cinetic added as a department the same night, under the owner's gate: Anthropic models only
+  (Opus 5.6 / Fable 5.2), max effort.
 - The two Grok bots briefed on the upstream skill (2026-12-25) have not yet been re-briefed on the fork.
 
 ## Licence

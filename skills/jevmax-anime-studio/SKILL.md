@@ -123,6 +123,7 @@ Previz is composition reference only (see Ground rules). It is never a generator
 | [Claude Animation Base](https://github.com/JohnHeibel/ClaudeAnimationBase) | painted 2D animation written in code, 24 fps, `onTwos(t)` — exact and repeatable, no GPU needed |
 | [Sakuga VFX](https://github.com/finktheartist/sakuga-vfx) | impact flash, smears, focus lines, smoke, debris — seed `Math.random` before load or renders differ |
 | [three-vrm](https://github.com/pixiv/three-vrm) | cel-shaded 3D hero in the browser; film frames always start at 0 and step `vrm.update(1/24)` |
+| [Cinetic](https://github.com/Leonxlnx/cinetic) (Studio skill) | motion design from code: script, animated artwork, cut to music, export check — titles, launch films, explainers, beat-cut assemblies | **Jay's model gate (2026-12-25): Anthropic models only, at max effort — Opus 5.6 or Fable 5.2. Never Astra, never any non-Anthropic seat, never a lower effort setting** |
 | [RIFE](https://github.com/hzwer/ECCV2022-RIFE) / [Video2X](https://github.com/k4yt3x/video2x) | clean-up only, per §7 — never across cuts, never over impact frames |
 
 ### Sound (Jay's first)
@@ -134,6 +135,7 @@ Previz is composition reference only (see Ground rules). It is never a generator
 | YuE2 / Song Exploder lane | composed music where a song is the job |
 | ACE-Step 1.5 (upstream) | generated music beds; fix BPM and length yourself because the edit is built on them |
 | HyperFrames (upstream) / ffmpeg | titles, cuts on the beat, final MP4 |
+| Cinetic Studio | code-built motion design and assemblies where the film itself should stay editable as code — under the Anthropic-only, max-effort gate above |
 
 ## 3. The order of work
 
