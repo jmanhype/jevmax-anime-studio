@@ -1,14 +1,21 @@
 #!/usr/bin/env python3
-"""Build the Jevmax Anime Studio animated film piece (assets/film.webp + film.mp4).
+"""Rejected v1, kept for the record. This does NOT build the launch film.
 
-Cinetic method, code-drawn: every output frame is a pure function of t
-(renderAt contract) — same t, same picture, any order. The six frames of the
+The launch film's picture and mix are built by the code in film/ - see
+film/README.md. No recorded command copies the master to assets/film.mp4 or
+makes assets/film.webp. This script is the first attempt: an 8 second
+silent piece that the owner rejected on 2026-12-25. It writes film-v1.mp4 and
+film-v1.webp, so that running it cannot overwrite the launch film.
+
+Code-drawn with PIL, without Cinetic's scripts or workflow: every output frame
+is a pure function of t — same t, same picture, any order. The six frames of the
 example shot (examples/01-first-shot.md) play in sequence, then the title
 lands word by word, then the picture settles back to the opening composition
 so the loop seam is invisible.
 
 Run:  python3 assets/build_film.py
-Out:  assets/film.webp (animated, loop) + assets/film.mp4, frames in /tmp.
+Out:  assets/film-v1.webp (animated, loop) + assets/film-v1.mp4, frames in /tmp.
+      Both outputs are ignored by git (.gitignore).
 """
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 import math, os, subprocess, sys
@@ -133,11 +140,11 @@ def main():
     base = os.path.dirname(os.path.abspath(__file__))
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-framerate", str(FPS),
                     "-i", f"{outdir}/f%03d.png", "-c:v", "libx264", "-crf", "18",
-                    "-pix_fmt", "yuv420p", os.path.join(base, "film.mp4")], check=True)
+                    "-pix_fmt", "yuv420p", os.path.join(base, "film-v1.mp4")], check=True)
     subprocess.run(["ffmpeg", "-nostdin", "-y", "-loglevel", "error", "-framerate", str(FPS),
                     "-i", f"{outdir}/f%03d.png", "-c:v", "libwebp", "-lossless", "0", "-q:v", "82",
-                    "-loop", "0", "-an", os.path.join(base, "film.webp")], check=True)
-    print("wrote film.mp4 + film.webp,", N, "frames")
+                    "-loop", "0", "-an", os.path.join(base, "film-v1.webp")], check=True)
+    print("wrote film-v1.mp4 + film-v1.webp,", N, "frames")
 
 if __name__ == "__main__":
     main()

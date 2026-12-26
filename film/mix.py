@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Mix the launch film: Monolithic arrangement + placed effects, Cinetic stage.
+"""Mix the 24 second launch film (v2, since replaced: mix60.py mixes the film
+that ships): Monolithic arrangement + placed effects, Cinetic stage.
 
 Music arrangement (stage.music_cut, absolute landmarks):
   film f0    <- Monolithic 7.87 s  (a downbeat; pulse established)
-  film f840  <- Monolithic 410.15 s (a downbeat) -> the track's own ending
-  lands exactly at film 24.0 s. The film ends when the record ends.
+  film f840  <- Monolithic 410.15 s (a downbeat) -> the film's last sample
+  is 420.15 s of a 434.02 s track (audio/library.json), under finish()'s
+  default 0.7 s fade. The film does not end where the record ends.
 Effects (stage.Cue: file, destination frame, source hit ms, trim, length,
 peak dBFS, action):
   flip latch on the sign landing, shutter ticks under the rush, a brake at
