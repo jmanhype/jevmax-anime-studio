@@ -1,4 +1,6 @@
 assets-raw/
+assets/film-v1.mp4
+assets/film-v1.webp
 film/.venv/
 film/work/
 film/audio/*.mp3
